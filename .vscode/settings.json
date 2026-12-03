@@ -4,4 +4,9 @@
   "editor.formatOnSave": true,
   "editor.defaultFormatter": "dbaeumer.vscode-eslint",
   "eslint.validate": ["javascript"],
+  "editor.inlineSuggest.enabled": false,
+  "cursor.completions.enabled": false,
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  }
 }
